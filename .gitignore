@@ -1,0 +1,23 @@
+# dependências
+/node_modules
+
+# build
+/build
+/dist
+
+# sistema operacional
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# arquivos desnecessários
+*.zip

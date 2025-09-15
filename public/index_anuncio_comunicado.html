@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevaMídia - Anúncio + Comunicado</title>
+    <link rel="stylesheet" href="styles_anuncio_comunicado.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="elevator-display-container">
+        <!-- Painel de Anúncios (Superior) -->
+        <div class="ad-panel">
+            <div class="ad-content active" id="ad1">
+                <div class="ad-logo">ElevaMídia</div>
+                <div class="ad-main">
+                    <div class="ad-text-section">
+                        <h1 class="ad-title">Faltou um ingrediente na receita?</h1>
+                    </div>
+                    <div class="ad-image-section">
+                        <img src="layout_anuncio_comunicado_v1.png" alt="Hambúrguer gourmet" class="ad-image">
+                    </div>
+                </div>
+            </div>
+
+            <div class="ad-content" id="ad2">
+                <div class="ad-logo">ElevaPubli</div>
+                <div class="ad-main">
+                    <div class="ad-text-section">
+                        <h1 class="ad-title">Conecte-se ao futuro</h1>
+                        <p class="ad-subtitle">Tecnologia que transforma</p>
+                    </div>
+                    <div class="ad-image-section">
+                        <img src="layout_anuncio_comunicado_v2.png" alt="Smartphone moderno" class="ad-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Painel de Comunicados (Inferior) -->
+        <div class="notice-panel">
+            <div class="notice-content active" id="notice1">
+                <div class="notice-header">
+                    <h2>AVISO!</h2>
+                </div>
+                <div class="notice-body">
+                    <p class="notice-greeting">Prezados condôminos,</p>
+                    <p class="notice-text">
+                        Você sofre a informar que sobre manutenção sobre o elevador vara 
+                        ocorrer a até:
+                    </p>
+                    <p class="notice-text">
+                        O atualizado confirma a manutenção na domingo da a partir da manhã 
+                        de um intensivo serviço prevista-se não utilizar o elevador durante.
+                    </p>
+                    <div class="notice-footer">
+                        <p class="notice-signature">A Administração</p>
+                        <p class="notice-date">08/01/2024</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notice-content" id="notice2">
+                <div class="notice-header green">
+                    <h2>COMUNICADO</h2>
+                </div>
+                <div class="notice-body">
+                    <p class="notice-greeting">Prezados moradores,</p>
+                    <p class="notice-text">
+                        Informamos que uma nova política de segurança do condomínio está em vigor.
+                    </p>
+                    <p class="notice-text">
+                        O horário de funcionamento é das 7h às 22h. Todos os visitantes devem se 
+                        registrar na portaria e estão sujeitos à aprovações.
+                    </p>
+                    <p class="notice-text">
+                        Para mais informações, entre em contato com a administração.
+                    </p>
+                    <div class="notice-footer">
+                        <p class="notice-thanks">Agradecemos pela compreensão.</p>
+                        <p class="notice-signature">Síndico</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles de Navegação -->
+        <div class="navigation-controls">
+            <button class="nav-btn active" onclick="switchContent(1)" data-content="1">Versão 1</button>
+            <button class="nav-btn" onclick="switchContent(2)" data-content="2">Versão 2</button>
+        </div>
+
+        <!-- Indicador de Progresso -->
+        <div class="progress-indicator">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <script src="script_anuncio_comunicado.js"></script>
+</body>
+</html>
+

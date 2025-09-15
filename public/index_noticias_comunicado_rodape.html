@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevaMídia - Notícias + Comunicado + Rodapé</title>
+    <link rel="stylesheet" href="styles_noticias_comunicado_rodape.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="elevator-display-container">
+        <!-- Painel de Notícias (Superior - 45%) -->
+        <div class="news-panel">
+            <div class="news-content active" id="news1">
+                <div class="news-source">
+                    <img src="https://logoeps.com/wp-content/uploads/2013/03/espn-vector-logo.png" alt="ESPN" class="source-logo">
+                </div>
+                <div class="news-main">
+                    <div class="news-category">CONMEBOL SUDAMERICANA</div>
+                    <div class="news-subtitle">PLAY-OFF</div>
+                    <h1 class="news-title">ATLÉTICO-MG X<br>ATLÉTICO BUCARAMANGA</h1>
+                    <div class="news-date-time">
+                        <span class="news-date">24 de julho</span>
+                        <span class="news-time">21:30</span>
+                    </div>
+                </div>
+                <div class="news-image-section">
+                    <div class="players-container">
+                        <div class="player player-1"></div>
+                        <div class="player player-2"></div>
+                        <div class="player player-3"></div>
+                        <div class="player player-4"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-content" id="news2">
+                <div class="news-source">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/11/Forbes-Logo.png" alt="Forbes" class="source-logo">
+                </div>
+                <div class="news-main">
+                    <h1 class="news-title">Guaraná do Brasil Ganha o Mundo com Acesso Inédito à Malásia</h1>
+                    <div class="news-description">
+                        Expansão internacional marca novo capítulo para o setor brasileiro de bebidas naturais
+                    </div>
+                </div>
+                <div class="news-image-section">
+                    <div class="guarana-image"></div>
+                </div>
+            </div>
+
+            <div class="news-content" id="news3">
+                <div class="news-source">
+                    <img src="https://logoeps.com/wp-content/uploads/2013/03/espn-vector-logo.png" alt="ESPN" class="source-logo">
+                </div>
+                <div class="news-main">
+                    <div class="news-category">BRASILEIRÃO</div>
+                    <div class="news-subtitle">NESTE DOMINGO, ÀS 16H</div>
+                    <h1 class="news-title">INTERNACIONAL X VASCO</h1>
+                    <div class="news-highlight">BRASILEIRÃO É NA RECORD</div>
+                </div>
+                <div class="news-image-section">
+                    <div class="players-container">
+                        <div class="player player-inter"></div>
+                        <div class="player player-vasco"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-content" id="news4">
+                <div class="news-source">
+                    <span class="source-text">Condo Academy</span>
+                </div>
+                <div class="news-main">
+                    <h1 class="news-title">O HUB de crescimento e networking do mercado condominial.</h1>
+                    <div class="news-stats">
+                        <div class="stat">
+                            <span class="stat-number">+60</span>
+                            <span class="stat-label">Cursos e professores especializados</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">+1000</span>
+                            <span class="stat-label">Alunos que confiam na Condo Academy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Painel de Comunicados (Meio - 45%) -->
+        <div class="notice-panel">
+            <div class="notice-content active" id="notice1">
+                <div class="notice-icon-section">
+                    <div class="prohibition-icon">
+                        <svg viewBox="0 0 100 100" class="bike-icon">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="#dc2626" stroke-width="8"/>
+                            <line x1="20" y1="20" x2="80" y2="80" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+                            <!-- Bicicleta -->
+                            <circle cx="30" cy="65" r="8" fill="none" stroke="#374151" stroke-width="2"/>
+                            <circle cx="70" cy="65" r="8" fill="none" stroke="#374151" stroke-width="2"/>
+                            <path d="M30 65 L45 45 L55 45 L70 65" fill="none" stroke="#374151" stroke-width="2"/>
+                            <path d="M45 45 L50 35 L60 35" fill="none" stroke="#374151" stroke-width="2"/>
+                            <path d="M55 45 L50 55" fill="none" stroke="#374151" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="notice-text-section">
+                    <h2 class="notice-title">Não deixem bicicletas nos halls.</h2>
+                    <p class="notice-subtitle">Sujeito a notificação e multa.</p>
+                </div>
+            </div>
+
+            <div class="notice-content" id="notice2">
+                <div class="notice-header green">
+                    <h2>COMUNICADO IMPORTANTE</h2>
+                </div>
+                <div class="notice-body">
+                    <p class="notice-greeting">Prezados moradores,</p>
+                    <p class="notice-text">
+                        Informamos que será realizada manutenção preventiva no sistema de elevadores no próximo sábado, das 8h às 17h.
+                    </p>
+                    <p class="notice-text">
+                        Durante este período, recomendamos o uso das escadas. Pedimos a compreensão de todos.
+                    </p>
+                    <div class="notice-footer">
+                        <p class="notice-signature">A Administração</p>
+                        <p class="notice-date">24/07/2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rodapé Informativo (Inferior - 10%) -->
+        <div class="footer-panel">
+            <div class="footer-time">
+                <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12,6 12,12 16,14"/>
+                </svg>
+                <span id="current-time">06:24</span>
+            </div>
+            
+            <div class="footer-weather">
+                <div class="weather-current">
+                    <svg class="weather-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+                    </svg>
+                    <span class="temp-current">22°</span>
+                    <span class="temp-min">12°</span>
+                </div>
+                <div class="weather-tomorrow">
+                    <svg class="weather-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <span class="temp-label">Amanhã</span>
+                    <span class="temp-tomorrow">25°</span>
+                    <span class="temp-min-tomorrow">14°</span>
+                </div>
+            </div>
+            
+            <div class="footer-date">
+                <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="8" y1="2" x2="8" y2="6"/>
+                    <line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+                <span id="current-date">24/07/2024</span>
+            </div>
+        </div>
+
+        <!-- Indicador de Progresso -->
+        <div class="progress-indicator">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <script src="script_noticias_comunicado_rodape.js"></script>
+</body>
+</html>
+

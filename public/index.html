@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevaMídia - Publicidade Inteligente em Elevadores</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="elevator-ad-container">
+        <!-- Versão 1 do Anúncio -->
+        <div class="ad-layout active" id="ad1">
+            <div class="header">
+                <h1 class="logo">ElevaMídia</h1>
+            </div>
+            
+            <div class="main-content">
+                <div class="image-section">
+                    <img src="layout_anuncio_elevador.png" alt="Executivo em elevador" class="main-image">
+                </div>
+                
+                <div class="text-section">
+                    <div class="highlight-text">
+                        Transforme seu elevador em uma mídia poderosa
+                    </div>
+                    
+                    <div class="cta-section">
+                        <div class="contact-info">
+                            contato@elevemidia.com.br
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <div class="city-background"></div>
+                <div class="megaphone-icon">📢</div>
+            </div>
+        </div>
+
+        <!-- Versão 2 do Anúncio -->
+        <div class="ad-layout" id="ad2">
+            <div class="header">
+                <h1 class="logo">ElevaPubli</h1>
+            </div>
+            
+            <div class="main-content">
+                <div class="image-section">
+                    <img src="layout_anuncio_elevador_v2.png" alt="Profissionais em elevador" class="main-image">
+                </div>
+                
+                <div class="text-section">
+                    <div class="main-title">
+                        Alcance seu público <span class="highlight">onde</span> ele está
+                    </div>
+                    <div class="subtitle">
+                        Publicidade inteligente em elevadores
+                    </div>
+                    
+                    <div class="cta-section">
+                        <button class="cta-button" onclick="showContact()">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <div class="city-skyline"></div>
+                <div class="location-icon">📍</div>
+            </div>
+        </div>
+
+        <!-- Controles de Navegação -->
+        <div class="navigation-controls">
+            <button class="nav-btn active" onclick="switchAd(1)" data-ad="1">Versão 1</button>
+            <button class="nav-btn" onclick="switchAd(2)" data-ad="2">Versão 2</button>
+        </div>
+
+        <!-- Modal de Contato -->
+        <div class="modal-overlay" id="contactModal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+                <h2>Entre em Contato</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <input type="tel" placeholder="Seu telefone" required>
+                    <textarea placeholder="Mensagem" rows="4" required></textarea>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

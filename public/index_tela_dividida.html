@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevaMídia - Tela Dividida (Notícias + Anúncios)</title>
+    <link rel="stylesheet" href="styles_tela_dividida.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="elevator-display-container">
+        <!-- Painel de Notícias (Superior) -->
+        <div class="news-panel">
+            <div class="news-header">
+                <div class="news-ticker">
+                    <div class="ticker-content" id="tickerContent">
+                        <span class="news-item">
+                            <i class="icon">🌤️</i>
+                            <span class="news-text">CLIMA: 25°C Ensolarado</span>
+                        </span>
+                        <span class="news-item">
+                            <i class="icon">📈</i>
+                            <span class="news-text">ECONOMIA: Bolsa em alta 2,3%</span>
+                        </span>
+                        <span class="news-item">
+                            <i class="icon">🚗</i>
+                            <span class="news-text">TRÂNSITO: Congestionamento na Av. Paulista</span>
+                        </span>
+                        <span class="news-item">
+                            <i class="icon">⚽</i>
+                            <span class="news-text">ESPORTES: Brasil vence por 3x1</span>
+                        </span>
+                        <span class="news-item">
+                            <i class="icon">🏥</i>
+                            <span class="news-text">SAÚDE: Nova campanha de vacinação</span>
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="current-time" id="currentTime">
+                    14:30
+                </div>
+            </div>
+            
+            <div class="main-news">
+                <div class="main-news-item" id="mainNews">
+                    <div class="news-category">ECONOMIA</div>
+                    <div class="news-headline">Mercado financeiro registra alta histórica nesta semana</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Painel de Anúncios (Inferior) -->
+        <div class="ad-panel">
+            <div class="ad-content active" id="ad1">
+                <div class="ad-header">
+                    <div class="logo">ElevaMídia</div>
+                </div>
+                
+                <div class="ad-main">
+                    <div class="ad-image-section">
+                        <img src="layout_tela_dividida_v1.png" alt="Executivos em elevador" class="ad-image">
+                    </div>
+                    
+                    <div class="ad-text-section">
+                        <div class="ad-highlight">
+                            Transforme seu elevador em uma mídia poderosa
+                        </div>
+                        
+                        <div class="ad-cta">
+                            <div class="contact-info">
+                                contato@elevemidia.com.br
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ad-content" id="ad2">
+                <div class="ad-header">
+                    <div class="logo">ElevaPubli</div>
+                </div>
+                
+                <div class="ad-main">
+                    <div class="ad-image-section">
+                        <img src="layout_tela_dividida_v2.png" alt="Profissionais diversos em elevador" class="ad-image">
+                    </div>
+                    
+                    <div class="ad-text-section">
+                        <div class="ad-title">
+                            Alcance seu público <span class="highlight">onde</span> ele está
+                        </div>
+                        <div class="ad-subtitle">
+                            Publicidade inteligente em elevadores
+                        </div>
+                        
+                        <div class="ad-cta">
+                            <button class="cta-button" onclick="showContact()">
+                                Saiba Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles de Navegação -->
+        <div class="navigation-controls">
+            <button class="nav-btn active" onclick="switchAd(1)" data-ad="1">Anúncio 1</button>
+            <button class="nav-btn" onclick="switchAd(2)" data-ad="2">Anúncio 2</button>
+        </div>
+
+        <!-- Modal de Contato -->
+        <div class="modal-overlay" id="contactModal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+                <h2>Entre em Contato</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <input type="tel" placeholder="Seu telefone" required>
+                    <textarea placeholder="Mensagem" rows="4" required></textarea>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script_tela_dividida.js"></script>
+</body>
+</html>
+
